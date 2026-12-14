@@ -9,6 +9,7 @@
   },
   "scripts": {
     "dev": "./scripts/dev.sh",
+    "dev:local": "./scripts/dev.sh local",
     "dev:mock": "pnpm --filter learning-app dev",
     "build": "pnpm --filter learning-app build",
     "test": "pnpm -r --if-present test:run",

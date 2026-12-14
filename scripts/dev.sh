@@ -74,4 +74,6 @@ DEMO_API_PID=$!
 # 注意: apps/learning-app/.env.local に VITE_AUTH0_* が設定されていると
 # Auth0 モードになるため、ローカル demo-api モードでは空にしておくこと。
 # 別のポートに逃げると demo-api の CORS や Codespaces のアドレスと食い違うため、5173 が使用中なら起動を止める
-VITE_API_BASE_URL="$API_BASE_URL" pnpm --filter learning-app dev --port "$LEARNING_APP_PORT" --strictPort
+# エラーの要因:VITE_API_BASE_URL="$API_BASE_URL" pnpm --filter learning-app dev --port "$LEARNING_APP_PORT" --strictPort --host 127.0.0.1
+[ "${1:-}" = "local" ] && host="--host 127.0.0.1" || host=""
+VITE_API_BASE_URL="$API_BASE_URL" pnpm --filter learning-app dev --port "$LEARNING_APP_PORT" --strictPort $host
