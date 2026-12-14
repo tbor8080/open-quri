@@ -41,5 +41,8 @@
         "python-envs.terminal.autoActivationType": "off"
       }
     }
-  }
+  },
+  "mounts": [
+    "source=${localEnv:HOME}/.ssh,target=/home/vscode/.ssh,type=bind"
+  ]
 }
