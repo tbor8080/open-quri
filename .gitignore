@@ -54,7 +54,3 @@ logs/
 
 # Playwright CLI verification artifacts
 .playwright-cli/
-
-# Lecture index
-aie-*.zip
-index.sqlite
